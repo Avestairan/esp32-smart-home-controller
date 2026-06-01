@@ -1,0 +1,16 @@
+# Arduino
+*.elf
+*.bin
+*.hex
+
+# Build folders
+build/
+.cache/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
